@@ -14,9 +14,9 @@
 
 <br>
 
-<!-- Bloco 1: Perfil Profissional Bilíngue (Sem bordas/padding de tabela sobrando em volta do avatar) -->
+<!-- Bloco 1: Perfil Profissional Bilíngue (Avatar 230px para texto não envolver abaixo) -->
 <div>
-  <img align="left" src="assets/ChatGPT Image 26_06_2026, 22_56_58.png" width="195" alt="Avatar Solarpunk Gabriel Vitório" />
+  <img align="left" src="assets/ChatGPT Image 26_06_2026, 22_56_58.png" width="230" alt="Avatar Solarpunk Gabriel Vitório" />
   <h3>Gabriel Vitório · João Pessoa, PB 🇧🇷</h3>
   <p>
     <b>🇧🇷 PT:</b> Analista de Suporte Técnico N1 remoto na <b>Novetech</b>, graduado em <b>Gestão da TI (UNIPÊ)</b>, Técnico em <b>ADS + SQL (+300h) pelo SENAC</b> e certificado <b>AWS Certified Cloud Practitioner</b>. Uno suporte operacional, nuvem e dados ao desenvolvimento em <b>Java, Spring Boot e APIs REST</b>.
@@ -89,15 +89,15 @@
 
 <br>
 
-<!-- Bloco 4: Além do Código Bilíngue (Sem bordas/padding de tabela sobrando em volta do GIF) -->
+<!-- Bloco 4: Além do Código Bilíngue (GIF 335px + texto conciso sem wrap abaixo do GIF) -->
 <div>
-  <img align="right" src="assets/solarpunk2.gif" width="320" alt="GIF Solarpunk Secundário" />
+  <img align="right" src="assets/solarpunk2.gif" width="335" alt="GIF Solarpunk Secundário" />
   <h3>🌱 Além do Código / Beyond Code</h3>
   <p>
-    <b>🇧🇷</b> Natureza e tecnologia em equilíbrio para sistemas sustentáveis e resilientes. Idiomas: Português (Nativo), Inglês e Espanhol (Intermediários).
+    <b>🇧🇷</b> Natureza e tecnologia juntas para sistemas sustentáveis e resilientes. Idiomas: PT (Nativo), EN e ES (Intermediários).
   </p>
   <p>
-    <b>🇺🇸</b> Nature and technology thriving together for sustainable, resilient systems. Languages: Portuguese (Native), English &amp; Spanish (Intermediate).
+    <b>🇺🇸</b> Nature &amp; technology thriving together for resilient systems. Languages: PT (Native), EN &amp; ES (Intermediate).
   </p>
   <a href="https://linkedin.com/in/gabriel-vitorio-b80b5b273"><img src="https://img.shields.io/badge/LinkedIn-047857?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:gvitorio052@gmail.com"><img src="https://img.shields.io/badge/E--mail-F59E0B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -118,16 +118,16 @@
 
 <br>
 
-<!-- Bloco 6: Métricas e Entregas (Mesma altura 170px nos 3 cards) -->
+<!-- Bloco 6: Métricas e Entregas (Mesma altura 155px para Stats e Top Languages ficarem lado a lado) -->
 <h3 align="center">📊 Métricas &amp; Entregas / Metrics &amp; Activity</h3>
 
 <div align="center">
-  <img src="https://github-readme-stats-salesp07.vercel.app/api?username=Gabrielvitori&show_icons=true&theme=transparent&title_color=10B981&icon_color=F59E0B&text_color=A3E635&border_color=047857&hide_border=false&border_radius=5" height="170" alt="GitHub Stats" />
-  <img src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=Gabrielvitori&layout=compact&theme=transparent&title_color=10B981&text_color=A3E635&border_color=047857&hide_border=false&border_radius=5" height="170" alt="Top Languages" />
+  <img src="https://github-readme-stats-salesp07.vercel.app/api?username=Gabrielvitori&show_icons=true&theme=transparent&title_color=10B981&icon_color=F59E0B&text_color=A3E635&border_color=047857&hide_border=false&border_radius=5" height="155" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=Gabrielvitori&layout=compact&theme=transparent&title_color=10B981&text_color=A3E635&border_color=047857&hide_border=false&border_radius=5" height="155" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Gabrielvitori&theme=transparent&ring=10B981&fire=F59E0B&currStreakNum=A3E635&currStreakLabel=10B981&sideNums=A3E635&sideLabels=A3E635&dates=A3E635&border=047857&hide_border=false&border_radius=5" height="170" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=Gabrielvitori&theme=transparent&ring=10B981&fire=F59E0B&currStreakNum=A3E635&currStreakLabel=10B981&sideNums=A3E635&sideLabels=A3E635&dates=A3E635&border=047857&hide_border=false&border_radius=5" height="155" alt="GitHub Streak" />
 </div>
 
 <br>
