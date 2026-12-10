@@ -14,23 +14,18 @@
 
 <br>
 
-<!-- Bloco 1: Perfil Profissional Bilíngue (Coluna esquerda calibrada 1:1 para o avatar) -->
-<table width="100%">
-  <tr>
-    <td width="28%" align="center" valign="middle">
-      <img src="assets/ChatGPT Image 26_06_2026, 22_56_58.png" width="210" alt="Avatar Solarpunk Gabriel Vitório" />
-    </td>
-    <td width="72%" align="left" valign="middle">
-      <h3>Gabriel Vitório · João Pessoa, PB 🇧🇷</h3>
-      <p>
-        <b>🇧🇷 PT:</b> Analista de Suporte Técnico N1 remoto na <b>Novetech</b>, graduado em <b>Gestão da TI (UNIPÊ)</b>, Técnico em <b>ADS + SQL (+300h) pelo SENAC</b> e certificado <b>AWS Certified Cloud Practitioner</b>. Uno suporte operacional, nuvem e dados ao desenvolvimento em <b>Java, Spring Boot e APIs REST</b>.
-      </p>
-      <p>
-        <b>🇺🇸 EN:</b> Remote L1 Technical Support Analyst at <b>Novetech</b>, B.Tech in <b>IT Management (UNIPÊ)</b>, <b>Systems Analysis &amp; SQL (+300h) at SENAC</b>, and <b>AWS Certified Cloud Practitioner</b>. Bridging IT support, cloud, and SQL troubleshooting with <b>Java, Spring Boot, and REST APIs</b>.
-      </p>
-    </td>
-  </tr>
-</table>
+<!-- Bloco 1: Perfil Profissional Bilíngue (Sem bordas/padding de tabela sobrando em volta do avatar) -->
+<div>
+  <img align="left" src="assets/ChatGPT Image 26_06_2026, 22_56_58.png" width="195" alt="Avatar Solarpunk Gabriel Vitório" />
+  <h3>Gabriel Vitório · João Pessoa, PB 🇧🇷</h3>
+  <p>
+    <b>🇧🇷 PT:</b> Analista de Suporte Técnico N1 remoto na <b>Novetech</b>, graduado em <b>Gestão da TI (UNIPÊ)</b>, Técnico em <b>ADS + SQL (+300h) pelo SENAC</b> e certificado <b>AWS Certified Cloud Practitioner</b>. Uno suporte operacional, nuvem e dados ao desenvolvimento em <b>Java, Spring Boot e APIs REST</b>.
+  </p>
+  <p>
+    <b>🇺🇸 EN:</b> Remote L1 Technical Support Analyst at <b>Novetech</b>, B.Tech in <b>IT Management (UNIPÊ)</b>, <b>Systems Analysis &amp; SQL (+300h) at SENAC</b>, and <b>AWS Certified Cloud Practitioner</b>. Bridging IT support, cloud, and SQL troubleshooting with <b>Java, Spring Boot, and REST APIs</b>.
+  </p>
+</div>
+<br clear="all" />
 
 <br>
 
@@ -94,24 +89,21 @@
 
 <br>
 
-<!-- Bloco 4: Além do Código Bilíngue (Proporção 58% / 42% calibrada para 16:9 do solarpunk2.gif) -->
-<table width="100%">
-  <tr>
-    <td width="58%" align="left" valign="middle">
-      <p><b>🌱 Além do Código / Beyond Code</b></p>
-      <p>
-        <b>🇧🇷</b> Natureza e tecnologia em equilíbrio para sistemas sustentáveis e resilientes. Idiomas: Português (Nativo), Inglês e Espanhol (Intermediários).<br>
-        <b>🇺🇸</b> Nature and technology thriving together for sustainable, resilient systems. Languages: Portuguese (Native), English &amp; Spanish (Intermediate).
-      </p>
-      <a href="https://linkedin.com/in/gabriel-vitorio-b80b5b273"><img src="https://img.shields.io/badge/LinkedIn-047857?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-      <a href="mailto:gvitorio052@gmail.com"><img src="https://img.shields.io/badge/E--mail-F59E0B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-      <a href="https://www.petajuda.tech"><img src="https://img.shields.io/badge/PetAjuda_Live-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="PetAjuda Live" /></a>
-    </td>
-    <td width="42%" align="center" valign="middle">
-      <img src="assets/solarpunk2.gif" width="100%" alt="GIF Solarpunk Secundário" />
-    </td>
-  </tr>
-</table>
+<!-- Bloco 4: Além do Código Bilíngue (Sem bordas/padding de tabela sobrando em volta do GIF) -->
+<div>
+  <img align="right" src="assets/solarpunk2.gif" width="320" alt="GIF Solarpunk Secundário" />
+  <h3>🌱 Além do Código / Beyond Code</h3>
+  <p>
+    <b>🇧🇷</b> Natureza e tecnologia em equilíbrio para sistemas sustentáveis e resilientes. Idiomas: Português (Nativo), Inglês e Espanhol (Intermediários).
+  </p>
+  <p>
+    <b>🇺🇸</b> Nature and technology thriving together for sustainable, resilient systems. Languages: Portuguese (Native), English &amp; Spanish (Intermediate).
+  </p>
+  <a href="https://linkedin.com/in/gabriel-vitorio-b80b5b273"><img src="https://img.shields.io/badge/LinkedIn-047857?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:gvitorio052@gmail.com"><img src="https://img.shields.io/badge/E--mail-F59E0B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.petajuda.tech"><img src="https://img.shields.io/badge/PetAjuda_Live-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="PetAjuda Live" /></a>
+</div>
+<br clear="all" />
 
 <br>
 
@@ -126,16 +118,16 @@
 
 <br>
 
-<!-- Bloco 6: Métricas e Entregas (Serviços ativos e testados no Preview) -->
+<!-- Bloco 6: Métricas e Entregas (Mesma altura 170px nos 3 cards) -->
 <h3 align="center">📊 Métricas &amp; Entregas / Metrics &amp; Activity</h3>
 
 <div align="center">
-  <img src="https://github-readme-stats-salesp07.vercel.app/api?username=Gabrielvitori&show_icons=true&theme=transparent&title_color=10B981&icon_color=F59E0B&text_color=A3E635&border_color=047857&hide_border=false&border_radius=5" height="175" alt="GitHub Stats" />
-  <img src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=Gabrielvitori&layout=compact&theme=transparent&title_color=10B981&text_color=A3E635&border_color=047857&hide_border=false&border_radius=5" height="175" alt="Top Languages" />
+  <img src="https://github-readme-stats-salesp07.vercel.app/api?username=Gabrielvitori&show_icons=true&theme=transparent&title_color=10B981&icon_color=F59E0B&text_color=A3E635&border_color=047857&hide_border=false&border_radius=5" height="170" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=Gabrielvitori&layout=compact&theme=transparent&title_color=10B981&text_color=A3E635&border_color=047857&hide_border=false&border_radius=5" height="170" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Gabrielvitori&theme=transparent&ring=10B981&fire=F59E0B&currStreakNum=A3E635&currStreakLabel=10B981&sideNums=A3E635&sideLabels=A3E635&dates=A3E635&border=047857&hide_border=false&border_radius=5" height="175" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=Gabrielvitori&theme=transparent&ring=10B981&fire=F59E0B&currStreakNum=A3E635&currStreakLabel=10B981&sideNums=A3E635&sideLabels=A3E635&dates=A3E635&border=047857&hide_border=false&border_radius=5" height="170" alt="GitHub Streak" />
 </div>
 
 <br>
