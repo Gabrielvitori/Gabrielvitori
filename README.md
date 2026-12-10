@@ -98,12 +98,10 @@
 <table width="100%">
   <tr>
     <td width="58%" align="left" valign="middle">
-      <h3>🌱 Além do Código / Beyond Code</h3>
+      <p><b>🌱 Além do Código / Beyond Code</b></p>
       <p>
-        <b>🇧🇷</b> Acredito no equilíbrio entre natureza e tecnologia para construir sistemas sustentáveis e resilientes. Idiomas: Português (Nativo), Inglês e Espanhol (Intermediários).
-      </p>
-      <p>
-        <b>🇺🇸</b> I believe nature and technology thrive together to build sustainable, resilient systems. Languages: Portuguese (Native), English &amp; Spanish (Intermediate).
+        <b>🇧🇷</b> Natureza e tecnologia em equilíbrio para sistemas sustentáveis e resilientes. Idiomas: Português (Nativo), Inglês e Espanhol (Intermediários).<br>
+        <b>🇺🇸</b> Nature and technology thriving together for sustainable, resilient systems. Languages: Portuguese (Native), English &amp; Spanish (Intermediate).
       </p>
       <a href="https://linkedin.com/in/gabriel-vitorio-b80b5b273"><img src="https://img.shields.io/badge/LinkedIn-047857?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
       <a href="mailto:gvitorio052@gmail.com"><img src="https://img.shields.io/badge/E--mail-F59E0B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -133,7 +131,7 @@
 
 <div align="center">
   <img src="https://github-readme-stats-salesp07.vercel.app/api?username=Gabrielvitori&show_icons=true&theme=transparent&title_color=10B981&icon_color=F59E0B&text_color=A3E635&border_color=047857&hide_border=false&border_radius=5" height="175" alt="GitHub Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Gabrielvitori&theme=github_dark" height="175" alt="Top Languages" />
+  <img src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=Gabrielvitori&layout=compact&theme=transparent&title_color=10B981&text_color=A3E635&border_color=047857&hide_border=false&border_radius=5" height="175" alt="Top Languages" />
 </div>
 
 <div align="center">
